@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function calcAverage(score1, score2, score3){
+            return (score1+score2+score3)/3
+        }
+        function Winner(avgDolphins, avgKoalas, minScore = 0){
+            if(avgDolphins > avgKoalas && avgDolphins >= minScore){
+                console.log('Dolphin win trophy');
+            } else if(avgKoalas > avgDolphins && avgKoalas >= minScore){
+                console.log('Koala win trophy');
+            } else if(avgDolphins == avgKoalas &&avgDolphins >= minScore && avgKoalas >= minScore){
+                console.log('2 teams are draw');
+            } else {
+                console.log('No team win');
+            }
+        }
+        //1
+        let avgDolphins1 = calcAverage(96, 108, 89);
+        let avgKoalas1 = calcAverage(88, 91, 110);
+        Winner(avgDolphins1, avgKoalas1)
+        //2
+        let avgDolphins2 = calcAverage(97, 112, 101);
+        let avgKoalas2 = calcAverage(109, 95, 123);
+        Winner(avgDolphins2, avgKoalas2,100)
+        //3
+        let avgDolphins3 = calcAverage(97, 112, 101);
+        let avgKoalas3 = calcAverage(109, 95, 106);
+        Winner(avgDolphins3, avgKoalas3,100)
+    </script>
+</body>
+</html>

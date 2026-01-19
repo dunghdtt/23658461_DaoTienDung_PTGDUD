@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai 8</title>
+</head>
+
+<body>
+    <script>
+        let bills = [22, 295, 176, 440, 37, 105, 10, 1100, 86, 52]
+        let tips = []
+        let total = []
+        function caclcTip(bills) {
+            if (bills >= 50 && bills <= 300) {
+                return bills * 0.15
+            } else {
+                return bills * 0.2
+            }
+        }
+        for (let i = 0; i < bills.length; i++) {
+            let tip = caclcTip(bills[i])
+            tips.push(tip)
+            total.push(tip + bills[i])
+        }
+        console.log(bills)
+        console.log(tips)
+        console.log(total)
+
+    </script>
+</body>
+
+</html>
